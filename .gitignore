@@ -1,0 +1,48 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node.js / TypeScript / Next.js
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+dist/
+**/dist/
+build/
+**/build/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local SQLite database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/data/
+
+# Flutter / Dart build & tooling artifacts
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/.pub/
+*.iml
+
+# Coverage, IDE & OS files
+coverage/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,23 @@
+{
+  "name": "worknexus-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WorkNexus integrated job board, corporate hiring, freelance marketplace, partner & supporter REST API",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "seed": "tsx src/seed.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
